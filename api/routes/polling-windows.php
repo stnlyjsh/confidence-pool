@@ -8,10 +8,6 @@
 // window where a game is plausibly live, pinned to the exact calendar date
 // rather than a guessed recurring weekly pattern.
 return [
-    '* 1-6 4 12 *',
-    '* 18-23 6 12 *',
-    '* 0-6 7 12 *',
-    '* 1-6 8 12 *',
     '* 1-6 11 12 *',
     '* 18-23 13 12 *',
     '* 0-6 14 12 *',
